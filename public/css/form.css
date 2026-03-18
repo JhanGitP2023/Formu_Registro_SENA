@@ -1,0 +1,183 @@
+/* Estilos Globales */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #74ebd5 0%, #acb6e5 100%);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Encabezado Fijo */
+.header-nav {
+    display: flex;
+    align-items: center;   /* Centrado vertical */
+    justify-content: space-between; /* Espacia el logo de los demás elementos */
+    background-color: #3abfc4;
+    padding: 10px 20px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-sizing: border-box; /* Evita que el padding ensanche el header */
+}
+
+.logo {
+    width: 50px;
+    height: auto;
+}
+
+.titulo {
+    flex-grow: 1;          /* Hace que el título ocupe el espacio disponible */
+    text-align: center;    /* Centra el texto internamente */
+    margin: 0;             /* Quita márgenes por defecto */
+    font-size: 24px;       /* Tamaño ajustado para el header */
+    color: #333;
+    /* Eliminamos position: relative y right: -350px */
+}
+
+/* Sección del Formulario */
+.form-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px; /* Espacio para el header fijo */
+    padding-bottom: 50px;
+}
+
+form {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: 600;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #444;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box; /* Evita que el padding ensanche el input */
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #3abfc4;
+}
+
+/* Contenedor de Contraseña con Ojo */
+.password-container {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 10px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    padding: 0;
+    color: #666;
+}
+
+/* Contenedor de Género */
+.genero-container {
+    margin-top: 15px;
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.radio-group {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-top: 5px;
+}
+
+.radio-group input[type="radio"] {
+    width: auto;
+    margin: 0;
+}
+
+/* Botón Principal */
+button[type="submit"] {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 12px;
+    margin-top: 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background: #218838;
+}
+
+/* Mensajes de Error */
+.error {
+    color: #d9534f;
+    font-size: 0.85rem;
+    min-height: 1.2rem;
+    margin-top: 2px;
+}
+
+/* Footer */
+.footer-container {
+    background-color: #706e6e;
+    color: #fff;
+    padding: 20px 0;
+    width: 100%;
+    text-align: center;
+}
+
+.social-media-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+.social-icon {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+    /* Eliminamos el filtro que los ponía blancos */
+}
+
+.social-icon:hover {
+    transform: scale(1.2);
+}
+.social-icon:hover {
+    transform: scale(1.2);
+}
+
+.div-footer p {
+    margin: 0;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
